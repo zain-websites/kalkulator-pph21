@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kalkulator-pph21.pages.dev/sitemap.xml
+Sitemap: https://kalkulator-pph21-573.pages.dev/sitemap.xml
